@@ -1,0 +1,93 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.pkl
+*.pickle
+
+# Virtual environments
+venv/
+env/
+.venv/
+*.env
+*.dll
+out/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_cache/
+
+# Logs
+*.log
+logs/
+wandb/
+tensorboard/
+events.out.tfevents.*
+
+# -------------------------
+# HuggingFace / Transformers
+# -------------------------
+# Model checkpoints
+*.bin
+*.ckpt
+*.pt
+*.pth
+checkpoint/
+checkpoints/
+runs/
+
+# Tokenizers
+tokenizer.json
+tokenizer.model
+
+# HF Trainer output
+output/
+outputs/
+results/
+
+# datasets cache
+data/cache/
+cache/
+.dataset_cache/
+datasets/
+hf_cache/
+~/.cache/huggingface/
+
+# -------------------------
+# Project data
+# -------------------------
+data/*.jsonl
+data/raw/
+data/output/
+data/train/
+data/dev/
+data/test/
+data/stress/
+
+# Keep data folder but ignore contents
+data/*
+!data/.gitkeep
+
+# -------------------------
+# VSCode
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Env variables
+# -------------------------
+.env
+.env.*
+*.secret
+secrets/
